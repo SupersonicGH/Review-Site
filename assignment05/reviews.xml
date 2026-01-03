@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="0.91">
+    <channel>
+        <title>Justin Ford - Assignment 05</title>
+        <link>admin.php</link>
+        <description>Reviews posted on my RSS project</description>
+        <language>en-us</language>
+        <item>
+            <title/>
+            <link/>
+            <description/>
+        </item>
+          <item>
+            <title>God of War Ragnarok</title>
+            <link>http://localhost/dig3134c/assignment05/review.php?review_id=1</link>
+            <description>An epic sequel to God of War (2018) with more varied gameplay.</description>
+        </item>
+         <item>
+            <title>Final Fantasy XV</title>
+            <link>http://localhost/dig3134c/assignment05/review.php?review_id=2</link>
+            <description>A great story that falls apart in the final stretch. The consequences of a poor dev cycle become more evident as the game progresses.</description>
+        </item>
+         <item>
+            <title>Kingdom Hearts III</title>
+            <link>http://localhost/dig3134c/assignment05/review.php?review_id=3</link>
+            <description>A fantastic adventure that takes full advantage of modern hardware.</description>
+        </item>
+         <item>
+            <title>The Legend of Zelda: Breath of the Wild</title>
+            <link>http://localhost/dig3134c/assignment05/review.php?review_id=4</link>
+            <description>One of the greatest open-world games of all time.</description>
+        </item>
+         <item>
+            <title>Sonic Frontiers</title>
+            <link>http://localhost/dig3134c/assignment05/review.php?review_id=5</link>
+            <description>A promising, fun, and sometimes janky new take on the series.</description>
+        </item>
+         <item>
+            <title>Marvel's Spider-Man 2</title>
+            <link>http://localhost/dig3134c/assignment05/review.php?review_id=6</link>
+            <description>An excellent sequel that sometimes plays it safe.</description>
+        </item>
+    <item><title>Super Mario Galaxy</title><link>http://localhost/dig3134c/assignment05/review.php?review_id=14</link><description>One of the best 3d Mario games.</description></item></channel>
+</rss>

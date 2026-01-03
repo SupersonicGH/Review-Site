@@ -1,0 +1,13 @@
+table,
+th,
+td {
+    padding: 3px;
+    border: solid, 3px;
+    border-collapse: collapse;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: aliceblue;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
